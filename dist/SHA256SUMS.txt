@@ -10,3 +10,4 @@ e78aad1c42ae79ecd3572ea0ee57ba0d69fef68bd0ad0005deeaac5bb7da47fd  kun111-web-dsh
 8fc5e2479d121044a799bc76388507e373de9ad883ef64d25c8898abd859b221  dsh-wuthering-waves-intro-0.4.9.tgz
 f2f6adfaed5e5a46cb1f037b52fb3bd9b334279cef21480cb7f5a0a31535d501  dsh-wuthering-waves-intro-0.4.10.tgz
 b092731367da6485c106277adbdb5645fe785678ff73a1571fe1d6457bf14e39  dsh-wuthering-waves-intro-0.4.11.tgz
+9af9fa50383f016433535712eff2b110993a3ca49914632d33582b9a73129613  dsh-wuthering-waves-intro-0.4.12.tgz
