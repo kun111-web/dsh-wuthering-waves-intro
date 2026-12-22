@@ -4,23 +4,23 @@
 
 ![守岸人动画预览](assets/characters/shorekeeper.webp)
 
-当前版本 **0.4.12**。插件声明支持 DSH `>=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2`。仓库安装和手动升级流程已在 DSH `0.2.2-rc.3` 验证。
+当前版本 **0.4.13**。插件声明支持 DSH `>=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.4`。仓库安装和手动升级流程已在 DSH `0.2.2-rc.3` 验证。
 
 ## 安装与升级
 
 在 DSH「插件 → 添加插件」的顶部输入框粘贴 GitHub Release 的安装包地址，安装后启用插件。
 
 ```text
-https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/download/dsh-wuthering-waves-intro-v0.4.12/dsh-wuthering-waves-intro-0.4.12.tgz
+https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/download/dsh-wuthering-waves-intro-v0.4.13/dsh-wuthering-waves-intro-0.4.13.tgz
 ```
 
 升级时，从托盘完全退出 DSH，再用桌面端提供的 `dsh` 命令安装新版附件。重新打开 DSH 后，核对插件版本和启用状态。
 
 ```powershell
-dsh plugin --profile desktop add 'https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/download/dsh-wuthering-waves-intro-v0.4.12/dsh-wuthering-waves-intro-0.4.12.tgz'
+dsh plugin --profile desktop add 'https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/download/dsh-wuthering-waves-intro-v0.4.13/dsh-wuthering-waves-intro-0.4.13.tgz'
 ```
 
-离线安装时，先下载约 288 MiB 的 `dsh-wuthering-waves-intro-0.4.12.tgz`，再把完整文件路径填入「添加插件」。安装包内含全部素材，校验值见同页的 `SHA256SUMS.txt`。[最新安装包](https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/latest)
+离线安装时，先下载约 288 MiB 的 `dsh-wuthering-waves-intro-0.4.13.tgz`，再把完整文件路径填入「添加插件」。安装包内含全部素材，校验值见同页的 `SHA256SUMS.txt`。[最新安装包](https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/latest)
 
 ## 使用
 
