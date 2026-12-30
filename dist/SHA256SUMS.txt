@@ -16,3 +16,4 @@ a60fef50f9330a871301318c2c402e9ed03ff2d121a28318e056e41b49418972  dsh-wuthering-
 727ed0249e15eaa36d3f2e95835ee826deac43ab59653b4703b3a0475a409939  dsh-wuthering-waves-intro-0.4.15.tgz
 f15958c1aaebc56c3ff45470798432258bbf1eac42dcf860204abcf70aee09b1  dsh-wuthering-waves-intro-0.4.16.tgz
 507254cf0b1ea778abee25a974d747c36a1e97813da60e73ca3a9983b6cfedb1  dsh-wuthering-waves-intro-0.5.0.tgz
+a7506b5368b73d6ec98c4637e5effc71377687d536bdc39f3fe7508bba613c69  dsh-wuthering-waves-intro-0.5.1.tgz
