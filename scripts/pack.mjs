@@ -52,7 +52,7 @@ try {
   }
   assert.ok((await stat(archive)).size < 2 * 1024 ** 3, 'GitHub Release 附件必须小于 2 GiB');
   const contents = pack.files.map(file => file.path);
-  for (const file of ['src/index.js', 'src/client.js', 'src/playback.js', 'src/effects.js', 'src/style.css',
+  for (const file of ['src/index.js', 'src/startup-update.mjs', 'src/client.js', 'src/playback.js', 'src/effects.js', 'src/style.css',
     'src/characters.json', 'src/sketches.json', 'cordis.patch.yml', 'LICENSE', 'NOTICE.md', 'README.md',
     'assets/SOURCE.json']) assert.ok(contents.includes(file), file);
   for (const extension of ['mp4', 'webp']) {

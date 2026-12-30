@@ -3,6 +3,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { Readable } from 'node:stream';
 import { createHash, randomUUID } from 'node:crypto';
 import manifest from '../package.json' with { type: 'json' };
+import { registerStartupUpdate } from './startup-update.mjs';
 import characters from './characters.json' with { type: 'json' };
 import sketches from './sketches.json' with { type: 'json' };
 
@@ -109,6 +110,7 @@ export async function serveMedia(request) {
 }
 
 export async function apply(ctx) {
+  registerStartupUpdate(ctx, name, manifest.version, name);
   if (typeof ctx.webServer?.register !== 'function' || typeof ctx.effect !== 'function' || typeof ctx.on !== 'function') {
     console.warn('[鸣潮入场动画] 当前 DSH 缺少媒体扩展接口，已跳过动画。');
     return;
